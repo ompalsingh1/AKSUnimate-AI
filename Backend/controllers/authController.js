@@ -14,7 +14,7 @@ export const registerUser = async (req, res) => {
       });
     }
 
-    // Check if user already exists
+    // Check if user already exists 
     const existingUser = await User.findOne({ email });
 
     if (existingUser) {
